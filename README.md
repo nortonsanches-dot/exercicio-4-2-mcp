@@ -88,4 +88,6 @@ autograde validar 4.2
 _Em uma frase: qual detalhe da API REST o MCP tornou irrelevante para quem chama
 a tool?_
 
-<!-- A ser preenchida pelo aluno. -->
+Com o MCP, o agente não precisa conhecer os detalhes de comunicação com a API,
+como endereços, métodos HTTP e formatos de requisição, pois pode realizar suas
+tarefas diretamente por meio das ferramentas disponibilizadas.
